@@ -1,4 +1,4 @@
-from fastapi.testclient import TestClient
+﻿from fastapi.testclient import TestClient
 import app as study_app
 
 client = TestClient(study_app.app)
@@ -18,7 +18,7 @@ def test_health():
 def test_home():
     response = client.get('/')
     assert response.status_code == 200
-    assert b'StudyForge' in response.content
+    assert b'ScholarFlow' in response.content
 
 
 def test_openapi_docs():
@@ -52,3 +52,4 @@ def test_empty_question_validation():
     response = client.post('/api/chat', json={'question': ''})
     assert response.status_code == 422
     assert 'error' in response.json()
+

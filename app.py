@@ -1,5 +1,5 @@
-
-"""StudyForge AI — FastAPI application."""
+﻿
+"""ScholarFlow AI â€” FastAPI application."""
 
 import json
 import logging
@@ -75,7 +75,7 @@ MAX_CHUNKS_PER_DOCUMENT = 3
 
 
 app = FastAPI(
-    title="StudyForge AI API",
+    title="ScholarFlow AI API",
     description=(
         "Document-grounded academic research, "
         "study materials and writing feedback."
@@ -1096,7 +1096,7 @@ def grade_locally(essay, rubric):
 
         feedback_lines.append(
 
-            f"- **{name}: {value:.1f}/9** — {comment}"
+            f"- **{name}: {value:.1f}/9** â€” {comment}"
 
         )
 
@@ -1420,7 +1420,7 @@ def chat(
 
         system=(
 
-            "You are StudyForge AI, an academic research "
+            "You are ScholarFlow AI, an academic research "
 
             "and study assistant.\n\n"
 
@@ -2145,7 +2145,7 @@ def health():
 
         "status": "ok",
 
-        "service": "StudyForge AI",
+        "service": "ScholarFlow AI",
 
         "framework": "FastAPI"
 
@@ -2263,3 +2263,4 @@ if __name__ == "__main__":
         reload=False
 
     )
+

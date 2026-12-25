@@ -1,4 +1,4 @@
-# StudyForge AI
+﻿# ScholarFlow AI
 
 An independently branded academic workspace for document-grounded research chat, study materials, and essay feedback. The interface is built with HTML, CSS and vanilla JavaScript; the backend uses FastAPI and Python.
 
@@ -49,7 +49,7 @@ python app.py
 ## Deploy to Render
 
 1. Create a new, empty Git repository under your own account and upload this project. Do not upload `.env`, `.venv` or `instance/`.
-2. In Render, choose **New → Blueprint** and connect that repository; Render will read `render.yaml`.
+2. In Render, choose **New â†’ Blueprint** and connect that repository; Render will read `render.yaml`.
 3. Confirm the free web service. The blueprint generates `SECRET_KEY`. No AI API key is required; add `GROQ_API_KEY` later in Render environment settings only if you want optional generated responses.
 4. Deploy and open the generated `onrender.com` address.
 
@@ -76,22 +76,23 @@ python -m pytest -q
 ## Project structure
 
 ```text
-studyforge-ai/
-├── app.py
-├── requirements.txt
-├── Procfile
-├── render.yaml
-├── .env.example
-├── templates/
-│   └── index.html
-├── static/
-│   ├── css/style.css
-│   └── js/app.js
-└── tests/test_app.py
+scholarflow-ai/
+â”œâ”€â”€ app.py
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ Procfile
+â”œâ”€â”€ render.yaml
+â”œâ”€â”€ .env.example
+â”œâ”€â”€ templates/
+â”‚   â””â”€â”€ index.html
+â”œâ”€â”€ static/
+â”‚   â”œâ”€â”€ css/style.css
+â”‚   â””â”€â”€ js/app.js
+â””â”€â”€ tests/test_app.py
 ```
 
 ## Branding and source cleanup
 
-The uploaded starter contained third-party AI framework references, externally hosted image assets, a repository architecture image, and an unrelated insurance-claims paragraph in its academic documentation. This rewrite removes those assets and dependencies, uses a new StudyForge AI identity, and keeps the product scope consistently academic.
+The uploaded starter contained third-party AI framework references, externally hosted image assets, a repository architecture image, and an unrelated insurance-claims paragraph in its academic documentation. This rewrite removes those assets and dependencies, uses a new ScholarFlow AI identity, and keeps the product scope consistently academic.
 
 No personal author name is intentionally included in the new app UI or project documentation. Add your own name only where you personally want to claim authorship, and review the final repository history before publishing. This is a substantial independent rewrite of the uploaded starter, not a claim that the initial concept or source material never existed.
+
